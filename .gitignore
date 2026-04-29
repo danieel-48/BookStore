@@ -1,0 +1,36 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependency directories
+backend/vendor/
+frontend/node_modules/
+
+# Build artifacts
+frontend/dist/
+frontend/dist-ssr/
+backend/public/build/
+backend/public/hot
+
+# Runtime and log files
+backend/storage/logs/*.log
+backend/storage/pail/
+*.log
+
+# Local database and caches
+backend/database/*.sqlite
+backend/.phpunit.result.cache
+backend/.phpunit.cache/
+backend/bootstrap/cache/*.php
+
+# Coverage and temporary files
+coverage/
+*.tmp
+*.temp
